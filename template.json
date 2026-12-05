@@ -1,5 +1,5 @@
 {
-  "name": "Cap v4 Self-Hosted CAPTCHA (Proof-of-Work)",
+  "name": "Cap Self-Hosted CAPTCHA (Proof-of-Work)",
   "description": "Private proof-of-work CAPTCHA with dashboard, site keys, analytics, Valkey.",
   "category": "Authentication",
   "tags": [
@@ -101,5 +101,6 @@
       }
     }
   },
-  "buckets": []
+  "buckets": [],
+  "idSeed": "Cap v4 Self-Hosted CAPTCHA (Proof-of-Work)"
 }

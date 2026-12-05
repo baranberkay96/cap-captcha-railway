@@ -1,10 +1,10 @@
-# Cap v4 Self-Hosted CAPTCHA (Proof-of-Work): Railway template spec
+# Cap Self-Hosted CAPTCHA (Proof-of-Work): Railway template spec
 
 ## Listing
 
 | Field | Value |
 |---|---|
-| Name | **Cap v4 Self-Hosted CAPTCHA (Proof-of-Work)** (major version only: capd ships patch releases almost daily) |
+| Name | **Cap Self-Hosted CAPTCHA (Proof-of-Work)** (major version only: capd ships patch releases almost daily) |
 | Description | Private proof-of-work CAPTCHA with dashboard, site keys, analytics, Valkey. (73 chars) |
 | Category | Authentication (where Railway's "Cap" CAPTCHA template sits) |
 | Tags | cap, captcha, proof-of-work, recaptcha-alternative, hcaptcha-alternative, turnstile-alternative, bot-protection, anti-spam, privacy, valkey |
